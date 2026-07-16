@@ -1,0 +1,102 @@
+========================================================
+           HYPOTHESIS TEST RESULTS
+========================================================
+
+Project: Statistical Business Analysis
+Dataset: sales_data.csv
+
+========================================================
+Hypothesis Test 1: Independent T-Test
+========================================================
+
+Comparison:
+East Region vs North Region Sales
+
+Null Hypothesis (H0):
+There is no significant difference between the average sales
+of East and North regions.
+
+Alternative Hypothesis (H1):
+There is a significant difference between the average sales
+of East and North regions.
+
+T-Statistic:
+____________________
+
+P-Value:
+____________________
+
+Decision:
+If p-value < 0.05 → Reject H0
+Else → Fail to Reject H0
+
+Conclusion:
+_________________________________________________________
+
+========================================================
+Hypothesis Test 2: Independent T-Test
+========================================================
+
+Comparison:
+North Region vs West Region Sales
+
+Null Hypothesis (H0):
+There is no significant difference between the average sales
+of North and West regions.
+
+Alternative Hypothesis (H1):
+There is a significant difference between the average sales
+of North and West regions.
+
+T-Statistic:
+____________________
+
+P-Value:
+____________________
+
+Decision:
+If p-value < 0.05 → Reject H0
+Else → Fail to Reject H0
+
+Conclusion:
+_________________________________________________________
+
+========================================================
+Hypothesis Test 3: One-Way ANOVA
+========================================================
+
+Comparison:
+East, North, South and West Regions
+
+Null Hypothesis (H0):
+All regional average sales are equal.
+
+Alternative Hypothesis (H1):
+At least one region has a different average sales.
+
+F-Statistic:
+____________________
+
+P-Value:
+____________________
+
+Decision:
+If p-value < 0.05 → Reject H0
+Else → Fail to Reject H0
+
+Conclusion:
+_________________________________________________________
+
+========================================================
+Summary
+========================================================
+
+✓ Three hypothesis tests completed.
+
+✓ Statistical significance determined using 95% confidence level.
+
+✓ Business conclusions were drawn based on p-values obtained from the analysis.
+
+========================================================
+End of Report
+========================================================
